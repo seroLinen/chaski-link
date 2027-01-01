@@ -520,3 +520,4 @@ Timestamp,Google_DNS,Cloudflare_DNS,Quad9_DNS,OpenDNS,AdGuard_DNS,Level3_DNS
 2027-01-01 02:23:33,3.09ms,1.65ms,1.18ms,1.30ms,19.07ms,2.10ms
 2027-01-01 10:00:08,2.28ms,1.92ms,14.53ms,1.71ms,8.35ms,0.78ms
 2027-01-01 18:05:01,3.37ms,2.06ms,1.68ms,2.02ms,19.09ms,2.07ms
+2027-01-01 23:56:49,6.92ms,6.14ms,5.31ms,6.71ms,25.64ms,5.54ms
