@@ -518,3 +518,4 @@ Timestamp,Google_DNS,Cloudflare_DNS,Quad9_DNS,OpenDNS,AdGuard_DNS,Level3_DNS
 2026-12-31 15:35:22,6.56ms,5.05ms,5.29ms,5.16ms,32.66ms,24.07ms
 2026-12-31 21:42:08,7.20ms,5.85ms,5.11ms,5.35ms,31.97ms,22.57ms
 2027-01-01 02:23:33,3.09ms,1.65ms,1.18ms,1.30ms,19.07ms,2.10ms
+2027-01-01 10:00:08,2.28ms,1.92ms,14.53ms,1.71ms,8.35ms,0.78ms
